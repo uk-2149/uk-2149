@@ -48,14 +48,10 @@ I build **production web platforms** — REST APIs, PostgreSQL-backed workflows,
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=uk-2149&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats" />
+<img height="180em" src="https://github-readme-stats-fast.vercel.app/api?username=uk-2149&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
 <img height="180em" src="https://streak-stats.demolab.com?user=uk-2149&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=uk-2149&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=uk-2149&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution activity graph" />
-
-<img src="https://github-profile-trophy.vercel.app/?username=uk-2149&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=8&margin-h=8" alt="GitHub trophies" />
+<img height="180em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=uk-2149&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
 
 </div>
 
