@@ -43,7 +43,7 @@
 
 <div align="center">
 
-<img height="165em" src="https://github-readme-stats-fast.vercel.app/api?username=uk-2149&show_icons=true&theme=tokyonight&hide_border=true&hide=commits&hide_rank=true" alt="GitHub stats" />
+<img height="165em" src="https://github-readme-stats-fast.vercel.app/api?username=uk-2149&show_icons=true&theme=tokyonight&hide_border=true&hide=commits,contribs&hide_rank=true" alt="GitHub stats" />
 <img height="165em" src="https://streak-stats.demolab.com?user=uk-2149&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 <img height="165em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=uk-2149&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages" />
 
