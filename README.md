@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:8957e5&height=180&section=header&text=Utkal%20Kumar%20Das&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=I%20make%20webs%20%F0%9F%95%B8%EF%B8%8F%20%2B%20teach%20them%20to%20think&descAlignY=58&descSize=16" width="100%" />
 
-<a href="https://www.utkal.xyz/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=720&lines=I+build+stuff+people+actually+use;Backend+by+day%2C+LLM+gremlin+by+night;Final-year+%40+OUTR+%2727+%C2%B7+Bhubaneswar;Currently+teaching+walls+to+talk+%F0%9F%A7%B1;Open+to+cool+SDE+%2F+AI+roles" alt="Typing intro" /></a>
+<a href="https://www.utkal.xyz/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=720&lines=I+build+stuff+people+actually+use;Backend+by+day%2C+LLM+gremlin+by+night;Final-year+%40+OUTR+%2727+%C2%B7+Bhubaneswar;Open+to+cool+SDE+%2F+AI+roles" alt="Typing intro" /></a>
 
 <p>
   <a href="https://www.utkal.xyz/"><img src="https://img.shields.io/badge/Portfolio-utkal.xyz-1f6feb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
