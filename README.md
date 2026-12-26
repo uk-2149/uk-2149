@@ -19,17 +19,10 @@
 
 - 🧱 currently building: **Deewar Bolti Hai** — a house you can ask
 - 🤖 into: LLM pipelines that don't hallucinate (much)
-- 🤝 merged: [redis/ioredis#2365](https://github.com/redis/ioredis/pull/2365) · omna#213
+- 🤝 merged: [redis/ioredis#2365](https://github.com/redis/ioredis/pull/2365) · [omna#213](https://github.com/uk-2149)
 - 🏏 off-screen: cricket, gym, dosa
 
 ## 🚀 stuff I built
-
-<div align="center">
-
-<a href="https://github.com/uk-2149/makeurfolio"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=uk-2149&repo=makeurfolio&theme=tokyonight&hide_border=true" alt="makeurfolio" /></a>
-<a href="https://github.com/uk-2149/Zan"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=uk-2149&repo=Zan&theme=tokyonight&hide_border=true" alt="Zan" /></a>
-
-</div>
 
 | Project | What it is |
 |---|---|
